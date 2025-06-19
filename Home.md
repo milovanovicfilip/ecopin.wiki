@@ -1,3 +1,3 @@
-![logo1](https://github.com/user-attachments/assets/9ab0c1ee-029e-4a03-aef8-ed3881c787b6)
+![image](https://github.com/user-attachments/assets/b03f0143-d077-4bb1-9aa4-d29f0a5cc7ea)
 ***Dobrodošli na wiki strani Ecopin!***
-![logo1](https://github.com/user-attachments/assets/9ab0c1ee-029e-4a03-aef8-ed3881c787b6)
+![image](https://github.com/user-attachments/assets/173657c2-a732-4265-ad9b-fbd22dad89b2)
