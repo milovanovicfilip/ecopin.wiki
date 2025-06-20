@@ -85,7 +85,7 @@ Sistem je sestavljen iz treh glavnih komponent:
 | Vmesnik | Tip | Opis |
 |---------|-----|------|
 | REST API | HTTP/JSON | Komunikacija med frontendom in backendom |
-| Mapbox | JS SDK | Interaktivni prikaz zemljevida |
+| Leaflet | JS SDK | Interaktivni prikaz zemljevida |
 | MongoDB | NoSQL DB | Podatkovna baza sistema |
 
 ## 5. Ne-funkcionalne zahteve
