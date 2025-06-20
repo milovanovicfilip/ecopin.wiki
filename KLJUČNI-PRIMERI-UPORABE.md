@@ -53,7 +53,6 @@
 
 * Prijavi se v aplikacijo.
 * Klikni na svoj profil.
-* Odpri zavihek »Statistika«.
 
 **Rezultat:** Uporabnik vidi število svojih prijav, skupno zbrane točke in dosežene značke.
 
